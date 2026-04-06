@@ -1,0 +1,1 @@
+# Bangladeshi-hsc-student-study-destruction-problem-and-ai-solve
